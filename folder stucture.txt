@@ -1,0 +1,62 @@
+NEXTFLIX-BOOKING-HALF-MAIN
+│
+├── admin
+│   ├── includes
+│   │   └── dashboard.php
+│   ├── login.php
+│   ├── manage_bookings.php
+│   ├── manage_cinemas.php
+│   ├── manage_movies.php
+│   ├── manage_offers.php
+│   ├── manage_users.php
+│   ├── notifications.php
+│
+├── api
+│   ├── add_review.php
+│   ├── check_trailer_limit.php
+│   ├── make_booking.php
+│   ├── offers_api.php
+│   ├── payment_notify.php
+│   └── seat_status.php
+│
+├── assets
+│   ├── css
+│   │   ├── admin.css
+│   │   ├── animations.css
+│   │   └── style.css
+│   │
+│   ├── images
+│   │   ├── movies
+│   │   │   ├── darkknight.jpg.jpg
+│   │   │   ├── dune2.jpg.jpg
+│   │   │   ├── endgame.jpg.jpg
+│   │   │   └── inception.jpg.jpg
+│   │   └── logo.png
+│   │
+│   └── js
+│       ├── jquery.min.js
+│       ├── main.js
+│       └── seatpicker.js
+│
+├── includes
+│   ├── auth.php
+│   ├── db.php
+│   ├── footer.php
+│   ├── functions.php
+│   ├── header.php
+│   └── helpers.php
+│
+├── user
+│   ├── booking.php
+│   ├── cinemas.php
+│   ├── index.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── movies.php
+│   ├── offers.php
+│   ├── payment.php
+│   ├── profile.php
+│   └── register.php
+│
+├── folder stucture.txt
+└── sql.txt
